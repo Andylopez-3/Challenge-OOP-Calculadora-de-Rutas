@@ -65,23 +65,35 @@ Quitar obstáculos
 Salir del juego
 
 Ejemplo de Uso
+
 Filas del mapa: 5
+
 Columnas del mapa: 5
+
 Fila,columna de entrada: 0,0
+
 Fila,columna de salida: 4,4
+
 Cantidad de obstáculos: 2
+
 Fila,columna del obstáculo: 1,2
+
 Tipo de obstáculo: 1
+
 Fila,columna del obstáculo: 2,3
+
 Tipo de obstáculo: 2
 
 
 Resultado en consola:
 
-E . . . .
+E . . . .                                                                                                                                     
 . . # . .
+
 . . . ~ .
+
 . . . . .
+
 . . . . S
 
 
